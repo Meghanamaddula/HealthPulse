@@ -1,0 +1,15 @@
+country_iso3,country_iso2,country_name,region,income_level
+BGD,BD,Bangladesh,South Asia,Lower middle income
+BRA,BR,Brazil,Latin America & Caribbean ,Upper middle income
+CHN,CN,China,East Asia & Pacific,Upper middle income
+GBR,GB,United Kingdom,Europe & Central Asia,High income
+IDN,ID,Indonesia,East Asia & Pacific,Upper middle income
+IND,IN,India,South Asia,Lower middle income
+JPN,JP,Japan,East Asia & Pacific,High income
+LKA,LK,Sri Lanka,South Asia,Upper middle income
+NGA,NG,Nigeria,Sub-Saharan Africa ,Lower middle income
+NPL,NP,Nepal,South Asia,Lower middle income
+PAK,PK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income
+USA,US,United States,North America,High income
+WLD,1W,World,Aggregates,Aggregates
+ZAF,ZA,South Africa,Sub-Saharan Africa ,Upper middle income

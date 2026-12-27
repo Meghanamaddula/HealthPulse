@@ -1,0 +1,67 @@
+country_iso3,country_name,indicator_short_name,year,value,change_from_previous_year
+LKA,Sri Lanka,under5_mortality,2004,29.0,13.8
+LKA,Sri Lanka,under5_mortality,2005,14.0,-15.0
+LKA,Sri Lanka,under5_mortality,2009,21.5,9.5
+LKA,Sri Lanka,under5_mortality,2010,11.2,-10.3
+BRA,Brazil,measles_immunization,2020,79.0,-12.0
+IDN,Indonesia,measles_immunization,2020,76.0,-12.0
+IDN,Indonesia,measles_immunization,2022,92.0,20.0
+NGA,Nigeria,measles_immunization,2008,53.0,12.0
+NGA,Nigeria,measles_immunization,2012,41.0,-12.0
+BGD,Bangladesh,maternal_mortality,2021,194.0,42.0
+BGD,Bangladesh,maternal_mortality,2022,131.0,-63.0
+BRA,Brazil,maternal_mortality,2021,128.0,43.0
+IDN,Indonesia,maternal_mortality,2021,226.0,42.0
+IDN,Indonesia,maternal_mortality,2022,148.0,-78.0
+IND,India,maternal_mortality,2021,155.0,54.0
+IND,India,maternal_mortality,2022,90.0,-65.0
+ZAF,South Africa,maternal_mortality,2021,191.0,73.0
+ZAF,South Africa,maternal_mortality,2022,129.0,-62.0
+GBR,United Kingdom,health_expenditure_gdp,2020,12.10388088,2.1243
+GBR,United Kingdom,health_expenditure_gdp,2022,11.09679794,-0.9867
+IDN,Indonesia,health_expenditure_gdp,2022,2.69389749,-1.0125
+JPN,Japan,health_expenditure_gdp,2011,10.48780155,1.4248
+JPN,Japan,health_expenditure_gdp,2023,10.73979473,-1.583
+LKA,Sri Lanka,health_expenditure_gdp,2022,3.98300457,-1.2113
+NGA,Nigeria,health_expenditure_gdp,2003,5.05360985,2.563
+USA,United States,health_expenditure_gdp,2020,18.51597404,1.9711
+USA,United States,health_expenditure_gdp,2021,17.35207748,-1.1639
+WLD,World,health_expenditure_gdp,2020,10.7449481569344,1.0544
+LKA,Sri Lanka,infant_mortality,2004,16.8,4.7
+BGD,Bangladesh,life_expectancy,2020,71.421,-1.204
+BGD,Bangladesh,life_expectancy,2022,74.265,3.162
+BRA,Brazil,life_expectancy,2020,74.506,-1.303
+BRA,Brazil,life_expectancy,2021,73.038,-1.468
+BRA,Brazil,life_expectancy,2022,74.872,1.834
+GBR,United Kingdom,life_expectancy,2020,80.331756097561,-1.0374
+IDN,Indonesia,life_expectancy,2004,65.521,-1.613
+IDN,Indonesia,life_expectancy,2005,67.531,2.01
+IDN,Indonesia,life_expectancy,2020,68.817,-1.532
+IDN,Indonesia,life_expectancy,2021,67.452,-1.365
+IDN,Indonesia,life_expectancy,2022,70.925,3.473
+IND,India,life_expectancy,2021,67.282,-2.874
+IND,India,life_expectancy,2022,71.698,4.416
+LKA,Sri Lanka,life_expectancy,2004,68.022,-4.42
+LKA,Sri Lanka,life_expectancy,2005,73.073,5.051
+LKA,Sri Lanka,life_expectancy,2009,70.298,-2.258
+LKA,Sri Lanka,life_expectancy,2010,74.463,4.165
+LKA,Sri Lanka,life_expectancy,2021,76.278,-0.65
+NPL,Nepal,life_expectancy,2021,68.385,-0.721
+NPL,Nepal,life_expectancy,2022,70.087,1.702
+PAK,Pakistan,life_expectancy,2005,62.416,-0.681
+PAK,Pakistan,life_expectancy,2020,65.701,-1.028
+PAK,Pakistan,life_expectancy,2022,67.417,1.644
+USA,United States,life_expectancy,2020,76.9804878048781,-1.8073
+USA,United States,life_expectancy,2021,76.3292682926829,-0.6512
+WLD,World,life_expectancy,2020,72.1832103378325,-0.6869
+WLD,World,life_expectancy,2021,71.2164693463275,-0.9667
+WLD,World,life_expectancy,2022,72.9697343561482,1.7533
+ZAF,South Africa,life_expectancy,2001,57.161,-1.207
+ZAF,South Africa,life_expectancy,2002,55.58,-1.581
+ZAF,South Africa,life_expectancy,2003,54.245,-1.335
+ZAF,South Africa,life_expectancy,2009,57.413,1.431
+ZAF,South Africa,life_expectancy,2010,58.886,1.473
+ZAF,South Africa,life_expectancy,2011,60.602,1.716
+ZAF,South Africa,life_expectancy,2020,65.15,-0.921
+ZAF,South Africa,life_expectancy,2021,62.01,-3.14
+ZAF,South Africa,life_expectancy,2022,65.454,3.444

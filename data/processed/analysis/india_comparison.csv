@@ -1,0 +1,7 @@
+indicator,unit,comparison_year,india_value,world_value,india_rank_highest_first,india_value_2000,india_change_since_2000,india_percent_change_since_2000
+life_expectancy,years,2024,72.23,73.48,8 of 13,62.75,9.49,15.1
+infant_mortality,"deaths per 1,000 live births",2024,23.3,27.7,5 of 13,66.3,-43.0,-64.9
+under5_mortality,"deaths per 1,000 live births",2024,26.6,37.4,5 of 13,91.8,-65.2,-71.0
+maternal_mortality,"deaths per 100,000 live births",2023,80.0,197.0,7 of 13,362.0,-282.0,-77.9
+health_expenditure_gdp,% of GDP,2023,3.34,10.06,10 of 13,4.11,-0.77,-18.7
+measles_immunization,% of children ages 12-23 months,2024,97.0,84.3,2 of 13,56.0,41.0,73.2

@@ -1,0 +1,42 @@
+{
+  "raw_rows": 2100,
+  "clean_rows": 2100,
+  "observed_values": 2073,
+  "missing_values": 27,
+  "missing_percent": 1.29,
+  "missing_by_indicator": {
+    "SH.DYN.MORT": 0,
+    "SH.IMM.MEAS": 0,
+    "SH.STA.MMRT": 14,
+    "SH.XPD.CHEX.GD.ZS": 13,
+    "SP.DYN.IMRT.IN": 0,
+    "SP.DYN.LE00.IN": 0
+  },
+  "missing_by_country": {
+    "BGD": 2,
+    "BRA": 2,
+    "CHN": 2,
+    "GBR": 1,
+    "IDN": 2,
+    "IND": 2,
+    "JPN": 2,
+    "LKA": 2,
+    "NGA": 2,
+    "NPL": 2,
+    "PAK": 2,
+    "USA": 2,
+    "WLD": 2,
+    "ZAF": 2
+  },
+  "latest_year_with_data_by_indicator": {
+    "SH.DYN.MORT": 2024,
+    "SH.IMM.MEAS": 2024,
+    "SH.STA.MMRT": 2023,
+    "SH.XPD.CHEX.GD.ZS": 2024,
+    "SP.DYN.IMRT.IN": 2024,
+    "SP.DYN.LE00.IN": 2024
+  },
+  "out_of_range_values": 0,
+  "potential_outliers_flagged": 66,
+  "cleaning_steps": 17
+}

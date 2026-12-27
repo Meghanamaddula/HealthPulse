@@ -1,0 +1,7 @@
+indicator_short_name,unit,observations,mean,median,minimum,maximum,std_dev,first_year,last_year
+life_expectancy,years,325,70.29,70.54,47.14,84.56,8.6,2000,2024
+infant_mortality,"deaths per 1,000 live births",325,28.77,24.3,1.8,94.9,24.13,2000,2024
+under5_mortality,"deaths per 1,000 live births",325,39.18,29.5,2.4,177.3,37.42,2000,2024
+maternal_mortality,"deaths per 100,000 live births",312,206.15,128.5,3.0,1168.0,283.96,2000,2023
+health_expenditure_gdp,% of GDP,313,6.08,4.28,1.77,18.52,3.89,2000,2024
+measles_immunization,% of children ages 12-23 months,325,83.81,89.0,30.0,99.0,15.39,2000,2024

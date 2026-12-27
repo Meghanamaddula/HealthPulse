@@ -1,0 +1,16 @@
+indicator_1,indicator_2,year,countries_used,pearson_r,spearman_rho,strength,direction
+life_expectancy,infant_mortality,2024,13,-0.922,-0.897,strong,negative
+life_expectancy,under5_mortality,2024,13,-0.926,-0.929,strong,negative
+life_expectancy,maternal_mortality,2023,13,-0.848,-0.956,strong,negative
+life_expectancy,health_expenditure_gdp,2023,13,0.455,0.527,moderate,positive
+life_expectancy,measles_immunization,2024,13,0.811,0.41,strong,positive
+infant_mortality,under5_mortality,2024,13,0.98,0.993,strong,positive
+infant_mortality,maternal_mortality,2023,13,0.852,0.89,strong,positive
+infant_mortality,health_expenditure_gdp,2023,13,-0.489,-0.626,moderate,negative
+infant_mortality,measles_immunization,2024,13,-0.757,-0.349,strong,negative
+under5_mortality,maternal_mortality,2023,13,0.935,0.908,strong,positive
+under5_mortality,health_expenditure_gdp,2023,13,-0.415,-0.567,moderate,negative
+under5_mortality,measles_immunization,2024,13,-0.84,-0.383,strong,negative
+maternal_mortality,health_expenditure_gdp,2023,13,-0.295,-0.588,weak,negative
+maternal_mortality,measles_immunization,2023,13,-0.91,-0.556,strong,negative
+health_expenditure_gdp,measles_immunization,2023,13,0.138,-0.094,weak,positive

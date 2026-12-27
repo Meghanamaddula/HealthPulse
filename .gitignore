@@ -1,0 +1,22 @@
+# ---- Python virtual environment (each person creates their own) ----
+.venv/
+venv/
+
+# ---- Python cache files (created automatically, never needed in Git) ----
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# ---- Jupyter notebook autosave folders ----
+.ipynb_checkpoints/
+
+# ---- Run logs (machine-specific; recreated on every run) ----
+logs/
+
+# ---- Temporary lock files Excel creates while a workbook is open ----
+~$*.xlsx
+
+# ---- Editor and operating-system files ----
+.vscode/
+Thumbs.db
+desktop.ini

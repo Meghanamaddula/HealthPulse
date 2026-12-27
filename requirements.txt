@@ -1,0 +1,23 @@
+# HealthPulse - Python library requirements
+# Tested with Python 3.14 on Windows 11
+# Install with:  python -m pip install -r requirements.txt
+
+# API communication
+requests==2.34.2
+
+# Data handling and numerical work
+pandas==3.1.2
+numpy==2.5.5
+
+# Graphs
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# Excel workbook and charts
+openpyxl==3.1.5
+
+# Jupyter notebook support
+ipykernel==7.4.0
+
+# Automated tests
+pytest==9.2.0

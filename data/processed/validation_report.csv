@@ -1,0 +1,11 @@
+check,status,rows_failing,details
+Dataset is not empty,PASS,0,2100 rows found
+Mandatory columns present,PASS,0,All mandatory columns present
+Country identifiers valid,PASS,0,"0 rows without a country identifier, 0 rows with an unexpected country code"
+Indicator codes and units valid,PASS,0,"0 unknown indicator codes, 0 rows without a unit"
+Expected data types,PASS,0,"year dtype = int64, value dtype = float64"
+Year values valid,PASS,0,0 rows outside 2000-2024 or not a valid year
+No duplicate country-indicator-year,PASS,0,0 rows share a country-indicator-year with another row
+Numerical values correct,PASS,0,"0 infinite values, 0 rows where value_status does not match the value"
+Values within logical limits,PASS,0,0 impossible values
+All requested combinations present,PASS,0,2100 of 2100 expected country-indicator-year rows present

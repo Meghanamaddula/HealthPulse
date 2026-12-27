@@ -1,0 +1,18 @@
+step,check,action_taken,rows_affected,reason
+1,Column names,Already standard; no change,0,Consistent names make code readable and prevent typing mistakes
+2,Whitespace,Removed leading/trailing spaces from text,0,'India ' and 'India' must be treated as the same country
+3,Missing country code,Counted (none removed),0,Every observation must be linked to a country
+4,Unexpected country codes,None found,0,Only the 14 countries in config.py were requested
+5,Inconsistent country names,None found,0,Each country code must map to exactly one name
+6,Year data type,Converted text to whole number (Int64),0,"Years arrive from the API as text, e.g. ""2024""; rows_affected = values that could not be converted"
+7,Value data type,Converted to decimal number (float64),0,Calculations need numbers; rows_affected = non-numeric text that became missing
+8,Year range,Checked 2000-2024,0,Only the requested years should be present
+9,Exact duplicate rows,Removed (identical copies only),0,An identical repeated row would be double-counted in averages
+10,Conflicting duplicates (same country-indicator-year),"Counted, NOT removed",0,Two different values for the same observation cannot be resolved automatically; validation will fail if any exist
+11,Indicator names,Checked one name per indicator code,0,One code must always mean the same indicator
+12,Units,Filled unit column from official indicator definition,2100,The API 'unit' field was empty; units are needed on every graph and table
+13,Missing values,Kept as missing (no filling/imputation); listed in missing_values_detail.csv,27,Filling gaps with guessed numbers would create data the World Bank never published
+14,Impossible values,"Flagged, not removed",0,Values outside logical limits indicate an error; validation will fail if any exist
+15,"Potential outliers (year-to-year jumps, 3xIQR)","Flagged for review, NOT removed; listed in potential_outliers.csv",66,Large jumps can be real events (e.g. pandemics) or data problems; a human must judge
+16,Region names (country metadata),"Removed trailing spaces, e.g. 'Sub-Saharan Africa '",3,rows_affected = countries whose region/income text had extra spaces
+17,Country metadata,"Added region, income level and is_aggregate",0,rows_affected = rows with no matching country metadata (should be 0)

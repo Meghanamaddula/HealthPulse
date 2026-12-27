@@ -1,0 +1,28 @@
+country_iso3,country_name,indicator_code,indicator_short_name,year
+BGD,Bangladesh,SH.STA.MMRT,maternal_mortality,2024
+BRA,Brazil,SH.STA.MMRT,maternal_mortality,2024
+CHN,China,SH.STA.MMRT,maternal_mortality,2024
+GBR,United Kingdom,SH.STA.MMRT,maternal_mortality,2024
+IDN,Indonesia,SH.STA.MMRT,maternal_mortality,2024
+IND,India,SH.STA.MMRT,maternal_mortality,2024
+JPN,Japan,SH.STA.MMRT,maternal_mortality,2024
+LKA,Sri Lanka,SH.STA.MMRT,maternal_mortality,2024
+NGA,Nigeria,SH.STA.MMRT,maternal_mortality,2024
+NPL,Nepal,SH.STA.MMRT,maternal_mortality,2024
+PAK,Pakistan,SH.STA.MMRT,maternal_mortality,2024
+USA,United States,SH.STA.MMRT,maternal_mortality,2024
+WLD,World,SH.STA.MMRT,maternal_mortality,2024
+ZAF,South Africa,SH.STA.MMRT,maternal_mortality,2024
+BGD,Bangladesh,SH.XPD.CHEX.GD.ZS,health_expenditure_gdp,2024
+BRA,Brazil,SH.XPD.CHEX.GD.ZS,health_expenditure_gdp,2024
+CHN,China,SH.XPD.CHEX.GD.ZS,health_expenditure_gdp,2024
+IDN,Indonesia,SH.XPD.CHEX.GD.ZS,health_expenditure_gdp,2024
+IND,India,SH.XPD.CHEX.GD.ZS,health_expenditure_gdp,2024
+JPN,Japan,SH.XPD.CHEX.GD.ZS,health_expenditure_gdp,2024
+LKA,Sri Lanka,SH.XPD.CHEX.GD.ZS,health_expenditure_gdp,2024
+NGA,Nigeria,SH.XPD.CHEX.GD.ZS,health_expenditure_gdp,2024
+NPL,Nepal,SH.XPD.CHEX.GD.ZS,health_expenditure_gdp,2024
+PAK,Pakistan,SH.XPD.CHEX.GD.ZS,health_expenditure_gdp,2024
+USA,United States,SH.XPD.CHEX.GD.ZS,health_expenditure_gdp,2024
+WLD,World,SH.XPD.CHEX.GD.ZS,health_expenditure_gdp,2024
+ZAF,South Africa,SH.XPD.CHEX.GD.ZS,health_expenditure_gdp,2024

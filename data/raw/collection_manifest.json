@@ -1,0 +1,74 @@
+{
+  "run_id": "run_20261226T165332Z",
+  "retrieved_at_utc": "2026-12-26T16:53:32Z",
+  "source": "World Bank, World Development Indicators (WDI)",
+  "api_base_url": "https://api.worldbank.org/v2",
+  "api_documentation": "https://datahelpdesk.worldbank.org/knowledgebase/articles/889386-developer-information-overview",
+  "data_license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "countries_requested": {
+    "IND": "India",
+    "BGD": "Bangladesh",
+    "PAK": "Pakistan",
+    "LKA": "Sri Lanka",
+    "NPL": "Nepal",
+    "CHN": "China",
+    "IDN": "Indonesia",
+    "BRA": "Brazil",
+    "ZAF": "South Africa",
+    "NGA": "Nigeria",
+    "USA": "United States",
+    "GBR": "United Kingdom",
+    "JPN": "Japan",
+    "WLD": "World"
+  },
+  "years_requested": "2000:2024",
+  "per_page": 100,
+  "indicators": [
+    {
+      "indicator_code": "SP.DYN.LE00.IN",
+      "pages": 4,
+      "records_reported_by_api": 350,
+      "records_received": 350,
+      "records_with_value": 350
+    },
+    {
+      "indicator_code": "SP.DYN.IMRT.IN",
+      "pages": 4,
+      "records_reported_by_api": 350,
+      "records_received": 350,
+      "records_with_value": 350
+    },
+    {
+      "indicator_code": "SH.DYN.MORT",
+      "pages": 4,
+      "records_reported_by_api": 350,
+      "records_received": 350,
+      "records_with_value": 350
+    },
+    {
+      "indicator_code": "SH.STA.MMRT",
+      "pages": 4,
+      "records_reported_by_api": 350,
+      "records_received": 350,
+      "records_with_value": 336
+    },
+    {
+      "indicator_code": "SH.XPD.CHEX.GD.ZS",
+      "pages": 4,
+      "records_reported_by_api": 350,
+      "records_received": 350,
+      "records_with_value": 337
+    },
+    {
+      "indicator_code": "SH.IMM.MEAS",
+      "pages": 4,
+      "records_reported_by_api": 350,
+      "records_received": 350,
+      "records_with_value": 350
+    }
+  ],
+  "total_records": 2100,
+  "total_records_with_value": 2073,
+  "original_json_folder": "data\\raw\\api_responses\\run_20261226T165332Z",
+  "raw_csv": "data\\raw\\health_indicators_raw.csv"
+}

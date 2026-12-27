@@ -1,0 +1,351 @@
+country_iso3,country_name,region,income_level,is_aggregate,year,life_expectancy,infant_mortality,under5_mortality,maternal_mortality,health_expenditure_gdp,measles_immunization
+BGD,Bangladesh,South Asia,Lower middle income,False,2000,62.049,59.8,85.5,523.0,1.80504513,74.0
+BGD,Bangladesh,South Asia,Lower middle income,False,2001,62.836,56.6,80.2,495.0,1.77201855,77.0
+BGD,Bangladesh,South Asia,Lower middle income,False,2002,63.591,53.6,75.3,465.0,1.93417108,75.0
+BGD,Bangladesh,South Asia,Lower middle income,False,2003,64.288,50.8,70.8,436.0,1.96152198,76.0
+BGD,Bangladesh,South Asia,Lower middle income,False,2004,64.912,48.3,66.8,406.0,1.99854314,81.0
+BGD,Bangladesh,South Asia,Lower middle income,False,2005,65.509,46.0,63.0,378.0,2.05873919,88.0
+BGD,Bangladesh,South Asia,Lower middle income,False,2006,66.048,43.8,59.6,352.0,2.10646582,83.0
+BGD,Bangladesh,South Asia,Lower middle income,False,2007,66.458,41.8,56.5,334.0,2.17268491,89.0
+BGD,Bangladesh,South Asia,Lower middle income,False,2008,67.047,40.0,53.6,310.0,2.11878848,92.0
+BGD,Bangladesh,South Asia,Lower middle income,False,2009,67.527,38.3,51.1,293.0,2.18321705,93.0
+BGD,Bangladesh,South Asia,Lower middle income,False,2010,68.009,36.8,48.7,275.0,2.28807664,88.0
+BGD,Bangladesh,South Asia,Lower middle income,False,2011,68.499,35.3,46.5,258.0,2.36418128,93.0
+BGD,Bangladesh,South Asia,Lower middle income,False,2012,68.989,33.9,44.4,244.0,2.3537879,88.0
+BGD,Bangladesh,South Asia,Lower middle income,False,2013,69.487,32.6,42.4,230.0,2.29574466,91.0
+BGD,Bangladesh,South Asia,Lower middle income,False,2014,70.016,31.2,40.5,217.0,2.27915168,94.0
+BGD,Bangladesh,South Asia,Lower middle income,False,2015,70.543,29.8,38.5,204.0,2.27217698,97.0
+BGD,Bangladesh,South Asia,Lower middle income,False,2016,71.075,28.5,36.7,191.0,2.38938212,97.0
+BGD,Bangladesh,South Asia,Lower middle income,False,2017,71.606,27.3,35.0,179.0,2.36720181,97.0
+BGD,Bangladesh,South Asia,Lower middle income,False,2018,72.122,26.2,33.5,168.0,2.31622243,97.0
+BGD,Bangladesh,South Asia,Lower middle income,False,2019,72.625,25.4,32.3,157.0,2.12712646,97.0
+BGD,Bangladesh,South Asia,Lower middle income,False,2020,71.421,24.8,31.4,152.0,2.18254924,97.0
+BGD,Bangladesh,South Asia,Lower middle income,False,2021,71.103,24.5,30.9,194.0,2.26678729,97.0
+BGD,Bangladesh,South Asia,Lower middle income,False,2022,74.265,24.4,30.7,131.0,2.21544909,96.0
+BGD,Bangladesh,South Asia,Lower middle income,False,2023,74.672,24.4,30.6,115.0,2.17014575,96.0
+BGD,Bangladesh,South Asia,Lower middle income,False,2024,74.93,24.4,30.5,,,96.0
+BRA,Brazil,Latin America & Caribbean,Upper middle income,False,2000,69.584,29.1,34.4,69.0,8.33457184,99.0
+BRA,Brazil,Latin America & Caribbean,Upper middle income,False,2001,69.98,27.3,32.2,66.0,8.54963303,99.0
+BRA,Brazil,Latin America & Caribbean,Upper middle income,False,2002,70.396,25.6,30.1,66.0,8.69686985,96.0
+BRA,Brazil,Latin America & Caribbean,Upper middle income,False,2003,70.884,24.0,28.2,67.0,8.18899441,97.0
+BRA,Brazil,Latin America & Caribbean,Upper middle income,False,2004,71.361,22.4,26.3,70.0,8.12491989,97.0
+BRA,Brazil,Latin America & Caribbean,Upper middle income,False,2005,71.832,21.0,24.6,71.0,8.03539562,98.0
+BRA,Brazil,Latin America & Caribbean,Upper middle income,False,2006,72.296,19.7,23.1,72.0,8.24952507,99.0
+BRA,Brazil,Latin America & Caribbean,Upper middle income,False,2007,72.73,18.6,21.7,73.0,8.20182991,99.0
+BRA,Brazil,Latin America & Caribbean,Upper middle income,False,2008,73.111,17.6,20.5,71.0,8.01128483,99.0
+BRA,Brazil,Latin America & Caribbean,Upper middle income,False,2009,73.457,16.7,19.5,69.0,8.39480495,99.0
+BRA,Brazil,Latin America & Caribbean,Upper middle income,False,2010,73.779,16.0,18.6,66.0,7.94516611,99.0
+BRA,Brazil,Latin America & Caribbean,Upper middle income,False,2011,74.047,15.3,17.9,62.0,7.78819132,99.0
+BRA,Brazil,Latin America & Caribbean,Upper middle income,False,2012,74.335,14.8,17.2,60.0,7.73637724,99.0
+BRA,Brazil,Latin America & Caribbean,Upper middle income,False,2013,74.609,14.4,16.7,61.0,7.9766016,98.0
+BRA,Brazil,Latin America & Caribbean,Upper middle income,False,2014,74.823,14.0,16.3,63.0,8.39644146,97.0
+BRA,Brazil,Latin America & Caribbean,Upper middle income,False,2015,75.106,13.7,16.0,63.0,8.90929985,96.0
+BRA,Brazil,Latin America & Caribbean,Upper middle income,False,2016,75.081,14.6,16.8,64.0,9.16901684,95.0
+BRA,Brazil,Latin America & Caribbean,Upper middle income,False,2017,75.383,13.3,15.4,61.0,9.47125053,87.0
+BRA,Brazil,Latin America & Caribbean,Upper middle income,False,2018,75.633,13.1,15.2,62.0,9.46475029,92.0
+BRA,Brazil,Latin America & Caribbean,Upper middle income,False,2019,75.809,12.9,15.0,65.0,9.61449146,91.0
+BRA,Brazil,Latin America & Caribbean,Upper middle income,False,2020,74.506,12.8,14.9,85.0,9.62326527,79.0
+BRA,Brazil,Latin America & Caribbean,Upper middle income,False,2021,73.038,12.7,14.7,128.0,9.63646507,73.0
+BRA,Brazil,Latin America & Caribbean,Upper middle income,False,2022,74.872,12.6,14.6,104.0,9.38739491,81.0
+BRA,Brazil,Latin America & Caribbean,Upper middle income,False,2023,75.848,12.4,14.4,67.0,9.73092747,87.0
+BRA,Brazil,Latin America & Caribbean,Upper middle income,False,2024,76.023,12.3,14.2,,,93.0
+CHN,China,East Asia & Pacific,Upper middle income,False,2000,72.288,29.9,36.6,56.0,4.4535861,84.0
+CHN,China,East Asia & Pacific,Upper middle income,False,2001,72.675,27.8,34.1,52.0,4.19752026,85.0
+CHN,China,East Asia & Pacific,Upper middle income,False,2002,73.034,25.6,31.4,50.0,4.32156181,85.0
+CHN,China,East Asia & Pacific,Upper middle income,False,2003,73.385,23.4,28.8,47.0,4.35460472,85.0
+CHN,China,East Asia & Pacific,Upper middle income,False,2004,73.727,21.3,26.3,45.0,4.22949076,86.0
+CHN,China,East Asia & Pacific,Upper middle income,False,2005,74.085,19.4,24.0,42.0,4.11230803,86.0
+CHN,China,East Asia & Pacific,Upper middle income,False,2006,74.404,17.7,21.9,40.0,3.88655019,93.0
+CHN,China,East Asia & Pacific,Upper middle income,False,2007,74.789,16.1,20.1,38.0,3.61737728,94.0
+CHN,China,East Asia & Pacific,Upper middle income,False,2008,74.833,14.8,18.5,38.0,3.83627748,97.0
+CHN,China,East Asia & Pacific,Upper middle income,False,2009,75.317,13.5,17.1,35.0,4.27631998,99.0
+CHN,China,East Asia & Pacific,Upper middle income,False,2010,75.668,12.4,15.7,34.0,4.15821123,99.0
+CHN,China,East Asia & Pacific,Upper middle income,False,2011,75.889,11.4,14.6,33.0,4.26719379,99.0
+CHN,China,East Asia & Pacific,Upper middle income,False,2012,76.2,10.5,13.5,32.0,4.49046612,99.0
+CHN,China,East Asia & Pacific,Upper middle income,False,2013,76.452,9.7,12.5,30.0,4.63882637,99.0
+CHN,China,East Asia & Pacific,Upper middle income,False,2014,76.714,8.9,11.6,28.0,4.69880247,99.0
+CHN,China,East Asia & Pacific,Upper middle income,False,2015,76.975,8.2,10.7,26.0,4.85367584,99.0
+CHN,China,East Asia & Pacific,Upper middle income,False,2016,77.214,7.6,10.0,25.0,4.88338089,99.0
+CHN,China,East Asia & Pacific,Upper middle income,False,2017,77.235,7.0,9.3,24.0,4.9695034,99.0
+CHN,China,East Asia & Pacific,Upper middle income,False,2018,77.709,6.4,8.6,22.0,5.06933308,99.0
+CHN,China,East Asia & Pacific,Upper middle income,False,2019,77.94,6.0,8.0,21.0,5.26516867,99.0
+CHN,China,East Asia & Pacific,Upper middle income,False,2020,78.019,5.5,7.5,20.0,5.50441837,99.0
+CHN,China,East Asia & Pacific,Upper middle income,False,2021,78.117,5.1,7.0,21.0,5.25590324,99.0
+CHN,China,East Asia & Pacific,Upper middle income,False,2022,78.202,4.8,6.6,18.0,5.88078785,99.0
+CHN,China,East Asia & Pacific,Upper middle income,False,2023,77.953,4.4,6.1,16.0,5.94388866,95.0
+CHN,China,East Asia & Pacific,Upper middle income,False,2024,78.017,4.1,5.7,,,95.0
+GBR,United Kingdom,Europe & Central Asia,High income,False,2000,77.7414634146342,5.5,6.5,12.0,7.14559078,88.0
+GBR,United Kingdom,Europe & Central Asia,High income,False,2001,77.9926829268293,5.5,6.4,13.0,7.43276882,85.0
+GBR,United Kingdom,Europe & Central Asia,High income,False,2002,78.1439024390244,5.4,6.3,13.0,7.85946798,85.0
+GBR,United Kingdom,Europe & Central Asia,High income,False,2003,78.4463414634146,5.3,6.2,14.0,8.05214596,82.0
+GBR,United Kingdom,Europe & Central Asia,High income,False,2004,78.7463414634146,5.2,6.1,13.0,8.32219028,81.0
+GBR,United Kingdom,Europe & Central Asia,High income,False,2005,79.0487804878049,5.1,6.0,12.0,8.38108349,82.0
+GBR,United Kingdom,Europe & Central Asia,High income,False,2006,79.2487804878049,5.0,5.9,12.0,8.53970814,85.0
+GBR,United Kingdom,Europe & Central Asia,High income,False,2007,79.4487804878049,4.9,5.8,11.0,8.76035309,86.0
+GBR,United Kingdom,Europe & Central Asia,High income,False,2008,79.6,4.8,5.6,11.0,9.03295708,86.0
+GBR,United Kingdom,Europe & Central Asia,High income,False,2009,80.0512195121951,4.6,5.4,11.0,9.83944035,86.0
+GBR,United Kingdom,Europe & Central Asia,High income,False,2010,80.4024390243902,4.4,5.2,10.0,9.78799534,89.0
+GBR,United Kingdom,Europe & Central Asia,High income,False,2011,80.9512195121951,4.3,5.0,10.0,9.79682636,90.0
+GBR,United Kingdom,Europe & Central Asia,High income,False,2012,80.9048780487805,4.1,4.8,9.0,9.89332199,92.0
+GBR,United Kingdom,Europe & Central Asia,High income,False,2013,81.0048780487805,4.0,4.6,9.0,9.99087143,93.0
+GBR,United Kingdom,Europe & Central Asia,High income,False,2014,81.3048780487805,3.9,4.5,9.0,9.97686195,93.0
+GBR,United Kingdom,Europe & Central Asia,High income,False,2015,80.9560975609756,3.9,4.5,9.0,9.94044876,93.0
+GBR,United Kingdom,Europe & Central Asia,High income,False,2016,81.1560975609756,3.8,4.4,9.0,9.87085724,92.0
+GBR,United Kingdom,Europe & Central Asia,High income,False,2017,81.2560975609756,3.8,4.4,9.0,9.70468903,92.0
+GBR,United Kingdom,Europe & Central Asia,High income,False,2018,81.2560975609756,3.8,4.4,9.0,9.79496574,92.0
+GBR,United Kingdom,Europe & Central Asia,High income,False,2019,81.3691219512195,3.8,4.4,9.0,9.97954082,91.0
+GBR,United Kingdom,Europe & Central Asia,High income,False,2020,80.331756097561,3.9,4.4,14.0,12.10388088,91.0
+GBR,United Kingdom,Europe & Central Asia,High income,False,2021,80.6473170731707,3.9,4.4,13.0,12.08347321,91.0
+GBR,United Kingdom,Europe & Central Asia,High income,False,2022,81.0112195121951,4.0,4.5,15.0,11.09679794,90.0
+GBR,United Kingdom,Europe & Central Asia,High income,False,2023,81.2380975609756,4.1,4.6,8.0,10.99128914,90.0
+GBR,United Kingdom,Europe & Central Asia,High income,False,2024,81.3868536585366,4.1,4.7,,11.133358,89.0
+IDN,Indonesia,East Asia & Pacific,Upper middle income,False,2000,66.292,41.4,51.4,311.0,1.85297656,76.0
+IDN,Indonesia,East Asia & Pacific,Upper middle income,False,2001,66.583,39.6,49.0,300.0,2.11850214,76.0
+IDN,Indonesia,East Asia & Pacific,Upper middle income,False,2002,66.954,37.9,46.7,283.0,1.98062706,72.0
+IDN,Indonesia,East Asia & Pacific,Upper middle income,False,2003,67.134,36.3,44.6,279.0,2.24837184,74.0
+IDN,Indonesia,East Asia & Pacific,Upper middle income,False,2004,65.521,36.9,48.6,283.0,2.12002277,76.0
+IDN,Indonesia,East Asia & Pacific,Upper middle income,False,2005,67.531,33.3,40.7,268.0,2.53189397,77.0
+IDN,Indonesia,East Asia & Pacific,Upper middle income,False,2006,67.664,31.9,38.9,264.0,2.61946416,79.0
+IDN,Indonesia,East Asia & Pacific,Upper middle income,False,2007,67.914,30.6,37.2,257.0,2.82385564,76.0
+IDN,Indonesia,East Asia & Pacific,Upper middle income,False,2008,68.085,29.4,35.6,251.0,2.54842305,76.0
+IDN,Indonesia,East Asia & Pacific,Upper middle income,False,2009,68.267,28.2,34.1,246.0,2.62324095,74.0
+IDN,Indonesia,East Asia & Pacific,Upper middle income,False,2010,68.364,27.0,32.6,242.0,2.7908783,78.0
+IDN,Indonesia,East Asia & Pacific,Upper middle income,False,2011,68.629,25.9,31.2,230.0,2.98942471,80.0
+IDN,Indonesia,East Asia & Pacific,Upper middle income,False,2012,68.862,24.9,29.9,220.0,2.91427088,82.0
+IDN,Indonesia,East Asia & Pacific,Upper middle income,False,2013,69.064,23.9,28.6,208.0,2.86934805,87.0
+IDN,Indonesia,East Asia & Pacific,Upper middle income,False,2014,69.292,22.9,27.3,198.0,2.96433568,86.0
+IDN,Indonesia,East Asia & Pacific,Upper middle income,False,2015,69.52,21.9,26.1,190.0,2.92428517,87.0
+IDN,Indonesia,East Asia & Pacific,Upper middle income,False,2016,69.733,21.0,25.0,182.0,3.02147198,88.0
+IDN,Indonesia,East Asia & Pacific,Upper middle income,False,2017,69.953,20.1,23.8,173.0,2.90417194,90.0
+IDN,Indonesia,East Asia & Pacific,Upper middle income,False,2018,70.08,19.3,22.8,168.0,2.86757827,89.0
+IDN,Indonesia,East Asia & Pacific,Upper middle income,False,2019,70.349,18.5,21.8,161.0,2.87862897,88.0
+IDN,Indonesia,East Asia & Pacific,Upper middle income,False,2020,68.817,17.7,20.8,184.0,3.42067289,76.0
+IDN,Indonesia,East Asia & Pacific,Upper middle income,False,2021,67.452,17.0,19.9,226.0,3.70634937,72.0
+IDN,Indonesia,East Asia & Pacific,Upper middle income,False,2022,70.925,16.3,19.1,148.0,2.69389749,92.0
+IDN,Indonesia,East Asia & Pacific,Upper middle income,False,2023,71.146,15.7,18.4,140.0,2.70239949,82.0
+IDN,Indonesia,East Asia & Pacific,Upper middle income,False,2024,71.288,15.2,17.7,,,85.0
+IND,India,South Asia,Lower middle income,False,2000,62.749,66.3,91.8,362.0,4.10568476,56.0
+IND,India,South Asia,Lower middle income,False,2001,63.158,64.3,88.1,349.0,4.33754253,57.0
+IND,India,South Asia,Lower middle income,False,2002,63.649,62.4,84.6,330.0,4.31453371,56.0
+IND,India,South Asia,Lower middle income,False,2003,64.086,60.4,81.1,313.0,4.07877731,60.0
+IND,India,South Asia,Lower middle income,False,2004,64.484,58.5,77.7,296.0,4.02679491,64.0
+IND,India,South Asia,Lower middle income,False,2005,64.939,56.5,74.3,277.0,3.85508275,68.0
+IND,India,South Asia,Lower middle income,False,2006,65.373,54.5,71.0,258.0,3.66901541,69.0
+IND,India,South Asia,Lower middle income,False,2007,65.803,52.5,67.8,240.0,3.58103991,70.0
+IND,India,South Asia,Lower middle income,False,2008,66.247,50.5,64.5,223.0,3.58856082,72.0
+IND,India,South Asia,Lower middle income,False,2009,66.7,48.4,61.2,205.0,3.54637694,78.0
+IND,India,South Asia,Lower middle income,False,2010,67.162,46.3,58.1,188.0,3.33625913,82.0
+IND,India,South Asia,Lower middle income,False,2011,67.623,44.2,55.0,173.0,3.24634218,84.0
+IND,India,South Asia,Lower middle income,False,2012,68.076,42.2,52.0,160.0,3.32935286,83.0
+IND,India,South Asia,Lower middle income,False,2013,68.499,40.1,49.1,148.0,3.74944186,83.0
+IND,India,South Asia,Lower middle income,False,2014,68.932,38.2,46.4,137.0,3.61956549,85.0
+IND,India,South Asia,Lower middle income,False,2015,69.326,36.3,43.7,129.0,3.59565973,87.0
+IND,India,South Asia,Lower middle income,False,2016,69.709,34.6,41.3,121.0,3.50430417,88.0
+IND,India,South Asia,Lower middle income,False,2017,70.068,32.9,39.0,113.0,2.93597651,90.0
+IND,India,South Asia,Lower middle income,False,2018,70.415,31.3,36.9,107.0,2.8584938,93.0
+IND,India,South Asia,Lower middle income,False,2019,70.746,29.8,34.9,101.0,2.95299792,95.0
+IND,India,South Asia,Lower middle income,False,2020,70.156,28.3,33.0,101.0,3.34146094,89.0
+IND,India,South Asia,Lower middle income,False,2021,67.282,27.0,31.2,155.0,3.34680939,89.0
+IND,India,South Asia,Lower middle income,False,2022,71.698,25.7,29.5,90.0,3.39623499,95.0
+IND,India,South Asia,Lower middle income,False,2023,72.003,24.5,28.0,80.0,3.33944035,93.0
+IND,India,South Asia,Lower middle income,False,2024,72.235,23.3,26.6,,,97.0
+JPN,Japan,East Asia & Pacific,High income,False,2000,81.0760975609756,3.3,4.5,9.0,7.03456163,96.0
+JPN,Japan,East Asia & Pacific,High income,False,2001,81.4163414634146,3.1,4.3,8.0,7.23947906,98.0
+JPN,Japan,East Asia & Pacific,High income,False,2002,81.6907317073171,3.0,4.1,8.0,7.35235405,98.0
+JPN,Japan,East Asia & Pacific,High income,False,2003,81.76,2.9,4.0,8.0,7.48654842,98.0
+JPN,Japan,East Asia & Pacific,High income,False,2004,82.030243902439,2.8,3.9,7.0,7.53518438,98.0
+JPN,Japan,East Asia & Pacific,High income,False,2005,81.9551219512195,2.7,3.7,7.0,7.65818596,98.0
+JPN,Japan,East Asia & Pacific,High income,False,2006,82.3219512195122,2.7,3.6,7.0,7.68688869,97.0
+JPN,Japan,East Asia & Pacific,High income,False,2007,82.5070731707317,2.6,3.5,6.0,7.77935696,96.0
+JPN,Japan,East Asia & Pacific,High income,False,2008,82.5875609756098,2.5,3.4,6.0,8.08909321,95.0
+JPN,Japan,East Asia & Pacific,High income,False,2009,82.9314634146342,2.5,3.4,6.0,8.9587822,94.0
+JPN,Japan,East Asia & Pacific,High income,False,2010,82.8426829268293,2.4,3.3,6.0,9.0630064,94.0
+JPN,Japan,East Asia & Pacific,High income,False,2011,82.5912195121951,2.3,3.3,6.0,10.48780155,94.0
+JPN,Japan,East Asia & Pacific,High income,False,2012,83.0960975609756,2.2,3.1,6.0,10.67169094,96.0
+JPN,Japan,East Asia & Pacific,High income,False,2013,83.3319512195122,2.2,3.0,5.0,10.67438698,95.0
+JPN,Japan,East Asia & Pacific,High income,False,2014,83.5878048780488,2.1,2.9,5.0,10.7290144,98.0
+JPN,Japan,East Asia & Pacific,High income,False,2015,83.7939024390244,2.0,2.8,5.0,10.74969959,96.0
+JPN,Japan,East Asia & Pacific,High income,False,2016,83.9848780487805,2.0,2.7,5.0,10.65891552,96.0
+JPN,Japan,East Asia & Pacific,High income,False,2017,84.099756097561,1.9,2.6,5.0,10.65627098,97.0
+JPN,Japan,East Asia & Pacific,High income,False,2018,84.2109756097561,1.9,2.5,5.0,10.73988247,97.0
+JPN,Japan,East Asia & Pacific,High income,False,2019,84.3563414634146,1.8,2.5,5.0,10.96998405,96.0
+JPN,Japan,East Asia & Pacific,High income,False,2020,84.56,1.8,2.4,4.0,11.44974613,98.0
+JPN,Japan,East Asia & Pacific,High income,False,2021,84.4456097560976,1.8,2.4,4.0,12.08108234,95.0
+JPN,Japan,East Asia & Pacific,High income,False,2022,83.9963414634146,1.8,2.4,5.0,12.32275677,98.0
+JPN,Japan,East Asia & Pacific,High income,False,2023,84.0412195121951,1.8,2.4,3.0,10.73979473,94.0
+JPN,Japan,East Asia & Pacific,High income,False,2024,84.0363414634146,1.8,2.4,,,95.0
+LKA,Sri Lanka,South Asia,Upper middle income,False,2000,71.179,13.0,16.3,39.0,4.10818672,99.0
+LKA,Sri Lanka,South Asia,Upper middle income,False,2001,71.804,12.7,15.8,37.0,4.05662823,99.0
+LKA,Sri Lanka,South Asia,Upper middle income,False,2002,72.271,12.4,15.5,36.0,4.03715754,99.0
+LKA,Sri Lanka,South Asia,Upper middle income,False,2003,72.442,12.1,15.2,35.0,3.64646697,99.0
+LKA,Sri Lanka,South Asia,Upper middle income,False,2004,68.022,16.8,29.0,37.0,4.03912592,96.0
+LKA,Sri Lanka,South Asia,Upper middle income,False,2005,73.073,11.2,14.0,32.0,3.87908745,99.0
+LKA,Sri Lanka,South Asia,Upper middle income,False,2006,72.825,10.7,13.3,32.0,3.85019565,99.0
+LKA,Sri Lanka,South Asia,Upper middle income,False,2007,72.983,10.1,12.6,31.0,3.82258177,98.0
+LKA,Sri Lanka,South Asia,Upper middle income,False,2008,72.556,9.7,12.0,30.0,3.85482955,98.0
+LKA,Sri Lanka,South Asia,Upper middle income,False,2009,70.298,13.3,21.5,28.0,4.05676842,97.0
+LKA,Sri Lanka,South Asia,Upper middle income,False,2010,74.463,9.1,11.2,26.0,3.7414515,99.0
+LKA,Sri Lanka,South Asia,Upper middle income,False,2011,74.74,8.9,10.8,25.0,3.5819521,99.0
+LKA,Sri Lanka,South Asia,Upper middle income,False,2012,75.187,8.5,10.3,24.0,3.30659294,99.0
+LKA,Sri Lanka,South Asia,Upper middle income,False,2013,75.546,8.1,9.8,23.0,3.69365358,99.0
+LKA,Sri Lanka,South Asia,Upper middle income,False,2014,75.757,7.7,9.2,23.0,3.46786141,99.0
+LKA,Sri Lanka,South Asia,Upper middle income,False,2015,75.99,7.4,8.7,22.0,3.6826396,99.0
+LKA,Sri Lanka,South Asia,Upper middle income,False,2016,76.136,7.0,8.3,22.0,3.61788416,99.0
+LKA,Sri Lanka,South Asia,Upper middle income,False,2017,76.239,6.7,7.9,21.0,3.33093429,99.0
+LKA,Sri Lanka,South Asia,Upper middle income,False,2018,76.485,6.5,7.6,21.0,3.6418879,99.0
+LKA,Sri Lanka,South Asia,Upper middle income,False,2019,76.698,6.2,7.2,20.0,3.70119572,99.0
+LKA,Sri Lanka,South Asia,Upper middle income,False,2020,76.928,6.0,6.9,23.0,4.27431631,96.0
+LKA,Sri Lanka,South Asia,Upper middle income,False,2021,76.278,5.8,6.6,34.0,5.19427729,97.0
+LKA,Sri Lanka,South Asia,Upper middle income,False,2022,77.3,5.5,6.3,22.0,3.98300457,99.0
+LKA,Sri Lanka,South Asia,Upper middle income,False,2023,77.483,5.3,6.1,18.0,3.68313766,99.0
+LKA,Sri Lanka,South Asia,Upper middle income,False,2024,77.672,5.2,5.9,,,99.0
+NGA,Nigeria,Sub-Saharan Africa,Lower middle income,False,2000,47.143,94.9,177.3,1136.0,3.1973834,33.0
+NGA,Nigeria,Sub-Saharan Africa,Lower middle income,False,2001,47.549,91.8,170.5,1130.0,3.18946862,32.0
+NGA,Nigeria,Sub-Saharan Africa,Lower middle income,False,2002,48.02,88.6,163.9,1117.0,2.49063969,30.0
+NGA,Nigeria,Sub-Saharan Africa,Lower middle income,False,2003,48.618,85.6,157.4,1090.0,5.05360985,34.0
+NGA,Nigeria,Sub-Saharan Africa,Lower middle income,False,2004,49.148,82.7,151.4,1075.0,4.63368416,37.0
+NGA,Nigeria,Sub-Saharan Africa,Lower middle income,False,2005,49.538,80.0,145.8,1060.0,4.46591949,41.0
+NGA,Nigeria,Sub-Saharan Africa,Lower middle income,False,2006,49.876,77.7,140.9,1067.0,4.25775146,44.0
+NGA,Nigeria,Sub-Saharan Africa,Lower middle income,False,2007,50.381,75.6,136.5,1063.0,3.90997243,41.0
+NGA,Nigeria,Sub-Saharan Africa,Lower middle income,False,2008,50.748,73.8,132.5,1081.0,3.69581532,53.0
+NGA,Nigeria,Sub-Saharan Africa,Lower middle income,False,2009,51.08,72.3,129.2,1088.0,3.5801971,64.0
+NGA,Nigeria,Sub-Saharan Africa,Lower middle income,False,2010,51.315,71.1,126.3,1094.0,3.29653287,56.0
+NGA,Nigeria,Sub-Saharan Africa,Lower middle income,False,2011,51.49,70.0,123.8,1108.0,3.32077932,53.0
+NGA,Nigeria,Sub-Saharan Africa,Lower middle income,False,2012,51.688,69.1,121.6,1124.0,3.35984254,41.0
+NGA,Nigeria,Sub-Saharan Africa,Lower middle income,False,2013,51.827,68.5,119.9,1146.0,3.4206934,42.0
+NGA,Nigeria,Sub-Saharan Africa,Lower middle income,False,2014,51.94,68.1,118.7,1155.0,3.34840417,42.0
+NGA,Nigeria,Sub-Saharan Africa,Lower middle income,False,2015,51.939,68.0,117.8,1168.0,3.58194995,42.0
+NGA,Nigeria,Sub-Saharan Africa,Lower middle income,False,2016,52.189,68.1,117.4,1155.0,3.64773679,48.0
+NGA,Nigeria,Sub-Saharan Africa,Lower middle income,False,2017,52.397,68.3,117.2,1142.0,3.74762511,54.0
+NGA,Nigeria,Sub-Saharan Africa,Lower middle income,False,2018,52.669,68.7,117.2,1118.0,3.09069347,56.0
+NGA,Nigeria,Sub-Saharan Africa,Lower middle income,False,2019,53.009,69.1,117.4,1091.0,2.98547053,58.0
+NGA,Nigeria,Sub-Saharan Africa,Lower middle income,False,2020,53.072,69.5,117.4,1065.0,3.38063431,60.0
+NGA,Nigeria,Sub-Saharan Africa,Lower middle income,False,2021,53.455,69.9,117.6,1046.0,4.07625723,56.0
+NGA,Nigeria,Sub-Saharan Africa,Lower middle income,False,2022,54.079,70.2,117.5,1016.0,4.21020174,51.0
+NGA,Nigeria,Sub-Saharan Africa,Lower middle income,False,2023,54.462,70.1,116.8,993.0,4.19086456,54.0
+NGA,Nigeria,Sub-Saharan Africa,Lower middle income,False,2024,54.635,69.8,115.6,,,57.0
+NPL,Nepal,South Asia,Lower middle income,False,2000,62.642,62.0,78.7,480.0,3.13292074,71.0
+NPL,Nepal,South Asia,Lower middle income,False,2001,63.288,58.8,74.3,443.0,3.81229901,71.0
+NPL,Nepal,South Asia,Lower middle income,False,2002,63.507,56.0,70.2,414.0,3.93863344,71.0
+NPL,Nepal,South Asia,Lower middle income,False,2003,64.229,53.3,66.5,387.0,3.8560729,75.0
+NPL,Nepal,South Asia,Lower middle income,False,2004,64.744,51.0,63.1,364.0,4.04629898,73.0
+NPL,Nepal,South Asia,Lower middle income,False,2005,65.275,48.8,60.0,344.0,3.95095325,74.0
+NPL,Nepal,South Asia,Lower middle income,False,2006,65.891,46.9,57.3,318.0,3.54402447,85.0
+NPL,Nepal,South Asia,Lower middle income,False,2007,66.169,45.0,54.7,309.0,3.67297482,81.0
+NPL,Nepal,South Asia,Lower middle income,False,2008,66.442,43.3,52.4,302.0,3.81756353,79.0
+NPL,Nepal,South Asia,Lower middle income,False,2009,66.6,41.7,50.1,299.0,3.90179515,90.0
+NPL,Nepal,South Asia,Lower middle income,False,2010,66.772,40.1,47.9,297.0,4.36131525,86.0
+NPL,Nepal,South Asia,Lower middle income,False,2011,67.123,38.5,45.8,286.0,4.45220184,88.0
+NPL,Nepal,South Asia,Lower middle income,False,2012,67.364,36.9,43.7,272.0,4.49078751,86.0
+NPL,Nepal,South Asia,Lower middle income,False,2013,67.598,35.4,41.7,258.0,4.63012981,88.0
+NPL,Nepal,South Asia,Lower middle income,False,2014,67.812,33.9,39.7,245.0,5.07549381,88.0
+NPL,Nepal,South Asia,Lower middle income,False,2015,67.374,32.4,37.8,236.0,5.46615553,85.0
+NPL,Nepal,South Asia,Lower middle income,False,2016,68.444,31.0,36.0,214.0,5.42378998,83.0
+NPL,Nepal,South Asia,Lower middle income,False,2017,68.74,29.6,34.2,197.0,4.72174025,90.0
+NPL,Nepal,South Asia,Lower middle income,False,2018,69.036,28.3,32.6,183.0,4.52845383,91.0
+NPL,Nepal,South Asia,Lower middle income,False,2019,69.299,27.1,31.0,170.0,4.44524717,92.0
+NPL,Nepal,South Asia,Lower middle income,False,2020,69.106,25.9,29.6,153.0,5.2080965,87.0
+NPL,Nepal,South Asia,Lower middle income,False,2021,68.385,24.9,28.3,173.0,5.53498316,90.0
+NPL,Nepal,South Asia,Lower middle income,False,2022,70.087,23.9,27.1,139.0,6.52950287,90.0
+NPL,Nepal,South Asia,Lower middle income,False,2023,70.354,23.1,26.1,142.0,6.15843678,93.0
+NPL,Nepal,South Asia,Lower middle income,False,2024,70.636,22.2,25.1,,,97.0
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2000,61.903,88.8,107.9,419.0,2.48079324,57.0
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2001,62.241,86.6,105.1,400.0,2.33959723,59.0
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2002,62.556,84.7,102.5,380.0,2.42219901,60.0
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2003,62.834,83.0,100.1,358.0,2.10399199,62.0
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2004,63.097,81.4,98.0,333.0,2.03666282,63.0
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2005,62.416,80.0,96.0,316.0,2.37323904,61.0
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2006,63.624,78.6,94.2,284.0,2.73132491,59.0
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2007,63.807,77.3,92.3,265.0,2.62370729,57.0
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2008,64.002,75.9,90.5,254.0,2.56806731,56.0
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2009,64.206,74.4,88.5,246.0,2.49995875,56.0
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2010,64.378,72.8,86.5,240.0,2.42967653,57.0
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2011,64.659,71.1,84.3,234.0,2.23121333,59.0
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2012,64.883,69.3,82.0,227.0,2.22185278,63.0
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2013,65.129,67.4,79.6,220.0,2.4164784,68.0
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2014,65.374,65.5,77.2,211.0,2.48899078,71.0
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2015,65.641,63.6,74.8,202.0,2.49493265,75.0
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2016,65.943,61.7,72.4,193.0,2.57026362,75.0
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2017,66.223,59.8,70.1,184.0,2.7863009,76.0
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2018,66.481,58.1,67.9,178.0,2.82844949,79.0
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2019,66.729,56.3,65.8,173.0,2.84736943,81.0
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2020,65.701,54.6,63.7,178.0,2.95273018,83.0
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2021,65.773,53.0,61.7,193.0,2.99015832,81.0
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2022,67.417,51.3,59.7,160.0,2.90354776,82.0
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2023,67.649,49.7,57.8,155.0,2.51988316,84.0
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,False,2024,67.799,48.2,56.0,,,86.0
+USA,United States,North America,High income,False,2000,76.6365853658537,7.1,8.4,12.0,12.49002075,91.0
+USA,United States,North America,High income,False,2001,76.8365853658537,7.0,8.3,13.0,13.16817093,91.0
+USA,United States,North America,High income,False,2002,76.9365853658537,7.0,8.2,13.0,13.99535275,91.0
+USA,United States,North America,High income,False,2003,77.0365853658537,6.9,8.1,13.0,14.50557518,93.0
+USA,United States,North America,High income,False,2004,77.4878048780488,6.8,8.1,13.0,14.55123138,93.0
+USA,United States,North America,High income,False,2005,77.4878048780488,6.8,8.0,13.0,14.57946205,92.0
+USA,United States,North America,High income,False,2006,77.6878048780488,6.7,7.9,13.0,14.70878792,92.0
+USA,United States,North America,High income,False,2007,77.9878048780488,6.6,7.7,13.0,14.91832542,92.0
+USA,United States,North America,High income,False,2008,78.0390243902439,6.5,7.6,14.0,15.20723629,92.0
+USA,United States,North America,High income,False,2009,78.390243902439,6.4,7.5,15.0,16.20067596,90.0
+USA,United States,North America,High income,False,2010,78.5414634146342,6.2,7.3,15.0,16.19722366,92.0
+USA,United States,North America,High income,False,2011,78.6414634146341,6.1,7.2,15.0,16.14000511,92.0
+USA,United States,North America,High income,False,2012,78.7414634146342,6.0,7.0,16.0,16.11975479,91.0
+USA,United States,North America,High income,False,2013,78.7414634146342,5.9,6.9,16.0,15.95227051,92.0
+USA,United States,North America,High income,False,2014,78.8414634146341,5.8,6.8,17.0,16.1415844,92.0
+USA,United States,North America,High income,False,2015,78.690243902439,5.8,6.8,17.0,16.40155411,92.0
+USA,United States,North America,High income,False,2016,78.5390243902439,5.7,6.7,18.0,16.69203949,92.0
+USA,United States,North America,High income,False,2017,78.5390243902439,5.6,6.6,18.0,16.63827515,91.0
+USA,United States,North America,High income,False,2018,78.6390243902439,5.6,6.5,18.0,16.51312637,92.0
+USA,United States,North America,High income,False,2019,78.7878048780488,5.5,6.5,18.0,16.54486084,90.0
+USA,United States,North America,High income,False,2020,76.9804878048781,5.5,6.5,22.0,18.51597404,91.0
+USA,United States,North America,High income,False,2021,76.3292682926829,5.5,6.5,31.0,17.35207748,92.0
+USA,United States,North America,High income,False,2022,77.4341463414634,5.5,6.5,20.0,16.52875137,92.0
+USA,United States,North America,High income,False,2023,78.3853658536585,5.5,6.5,17.0,16.69414902,92.0
+USA,United States,North America,High income,False,2024,78.890243902439,5.5,6.5,,,92.0
+WLD,World,Aggregates,Aggregates,True,2000,67.6504396141276,53.3,76.7,328.0,8.60015074793441,71.5219449873876
+WLD,World,Aggregates,Aggregates,True,2001,67.9451435568208,51.9,74.3,321.0,8.98640864025502,72.5014099272097
+WLD,World,Aggregates,Aggregates,True,2002,68.2313267448811,49.9,71.3,311.0,9.3327281199851,72.0502800751947
+WLD,World,Aggregates,Aggregates,True,2003,68.5157468117208,48.0,68.3,301.0,9.48340383089313,73.6825347612181
+WLD,World,Aggregates,Aggregates,True,2004,68.771127903725,46.3,65.8,291.0,9.37565386063757,75.6514722036213
+WLD,World,Aggregates,Aggregates,True,2005,69.1115416819,44.1,62.3,283.0,9.30629023538618,77.0800677875313
+WLD,World,Aggregates,Aggregates,True,2006,69.4690857252565,42.3,59.6,276.0,9.22015952266788,78.7893538551751
+WLD,World,Aggregates,Aggregates,True,2007,69.804989192713,40.7,57.0,269.0,9.05957931167952,79.1925075260545
+WLD,World,Aggregates,Aggregates,True,2008,70.0043496602922,39.2,54.7,264.0,9.05582591135817,80.8211188037885
+WLD,World,Aggregates,Aggregates,True,2009,70.3803854680036,38.0,52.9,258.0,9.78792588406852,83.2360060131054
+WLD,World,Aggregates,Aggregates,True,2010,70.682753753682,36.7,50.6,253.0,9.45449060422475,83.9337016525259
+WLD,World,Aggregates,Aggregates,True,2011,70.9689514027432,35.9,49.5,247.0,9.31296098053229,84.5020475216327
+WLD,World,Aggregates,Aggregates,True,2012,71.2647174752837,34.0,46.7,239.0,9.32578568045729,83.8541484358614
+WLD,World,Aggregates,Aggregates,True,2013,71.5336007710135,33.1,45.1,235.0,9.29206428250917,83.9645938560439
+WLD,World,Aggregates,Aggregates,True,2014,71.7764475019283,32.1,43.9,231.0,9.39607207076149,84.2894028297708
+WLD,World,Aggregates,Aggregates,True,2015,71.9657378142368,31.5,42.9,228.0,9.66531334294196,84.7035474004182
+WLD,World,Aggregates,Aggregates,True,2016,72.1859831607257,30.6,41.7,220.0,9.78610232625961,85.0504824537262
+WLD,World,Aggregates,Aggregates,True,2017,72.3665057719657,30.0,40.9,215.0,9.66513245617359,85.3286349115481
+WLD,World,Aggregates,Aggregates,True,2018,72.6444418012572,29.6,40.0,211.0,9.57514590450075,86.4182630554377
+WLD,World,Aggregates,Aggregates,True,2019,72.8700940768282,29.2,39.6,207.0,9.69055672870254,86.2337649204771
+WLD,World,Aggregates,Aggregates,True,2020,72.1832103378325,29.1,39.2,211.0,10.7449481569344,83.8802785408766
+WLD,World,Aggregates,Aggregates,True,2021,71.2164693463275,29.3,39.6,242.0,10.293109508227,82.0412289018879
+WLD,World,Aggregates,Aggregates,True,2022,72.9697343561482,29.3,40.0,203.0,10.0051039767644,83.6928987348838
+WLD,World,Aggregates,Aggregates,True,2023,73.3314470316846,28.4,38.3,197.0,10.0586025910868,83.0137497857447
+WLD,World,Aggregates,Aggregates,True,2024,73.4830732048507,27.7,37.4,,,84.30290510832
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,False,2000,58.368,46.5,71.4,175.0,7.3366189,72.0
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,False,2001,57.161,47.2,74.5,192.0,7.12327909,69.0
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,False,2002,55.58,47.6,77.0,225.0,6.67774487,65.0
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,False,2003,54.245,48.3,79.2,245.0,7.04098177,62.0
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,False,2004,53.963,48.7,80.7,259.0,6.938416,63.0
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,False,2005,53.914,47.7,79.8,279.0,6.86216164,64.0
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,False,2006,54.22,46.0,76.9,283.0,6.87650871,69.0
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,False,2007,54.948,44.0,71.2,272.0,6.90510845,68.0
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,False,2008,55.982,41.0,63.7,272.0,7.14832258,73.0
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,False,2009,57.413,38.2,56.9,241.0,7.64941454,77.0
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,False,2010,58.886,36.0,50.3,226.0,7.79358244,72.0
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,False,2011,60.602,34.5,45.6,202.0,7.94434404,77.0
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,False,2012,61.737,33.3,43.1,194.0,8.00428867,79.0
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,False,2013,62.388,32.1,41.4,180.0,8.10322285,78.0
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,False,2014,63.184,30.7,39.7,162.0,7.87136555,84.0
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,False,2015,64.053,29.3,38.2,150.0,8.05304241,86.0
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,False,2016,64.749,28.0,36.8,141.0,8.07959366,84.0
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,False,2017,65.422,26.8,35.7,134.0,7.97711372,81.0
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,False,2018,65.726,25.8,34.9,128.0,8.0819664,81.0
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,False,2019,66.071,25.1,34.3,119.0,8.24652863,83.0
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,False,2020,65.15,24.5,33.9,118.0,9.02174091,84.0
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,False,2021,62.01,24.3,34.0,191.0,8.6645031,87.0
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,False,2022,65.454,24.3,34.3,129.0,8.74512291,86.0
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,False,2023,66.139,24.3,34.8,118.0,8.90966797,80.0
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,False,2024,66.312,24.2,35.1,,,76.0

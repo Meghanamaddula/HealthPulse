@@ -1,0 +1,20 @@
+{
+  "comparison_years": {
+    "health_expenditure_gdp": 2023,
+    "infant_mortality": 2024,
+    "life_expectancy": 2024,
+    "maternal_mortality": 2023,
+    "measles_immunization": 2024,
+    "under5_mortality": 2024
+  },
+  "findings": [
+    "In 2024, life expectancy at birth ranged from 54.63 years (Nigeria) to 84.04 years (Japan); the World value was 73.48 years.",
+    "In 2024, infant mortality ranged from 1.8 (Japan) to 69.8 (Nigeria) deaths per 1,000 live births; the World value was 27.7.",
+    "India's life expectancy was 72.23 years in 2024 (rank 8 of 13 among the selected countries), +9.49 years since 2000.",
+    "India's infant mortality fell from 66.3 to 23.3 deaths per 1,000 live births between 2000 and 2024 (-64.9%).",
+    "Every selected country recorded lower infant mortality in 2024 than in 2000: the largest relative fall was in China (-86.3%) and the smallest in United States (-22.5%).",
+    "Across 13 countries in 2024, life expectancy and infant mortality show a strong negative correlation (Pearson r = -0.922, Spearman rho = -0.897). This shows the two move together; it does not show that one causes the other.",
+    "Life expectancy was lower in 2021 than in 2019 in 10 of 13 selected countries, a period that coincides with the COVID-19 pandemic; the largest fall was in South Africa (-4.06 years).",
+    "Comparison years differ by indicator because the most recent data is not yet available for every country: health_expenditure_gdp = 2023, infant_mortality = 2024, life_expectancy = 2024, maternal_mortality = 2023, measles_immunization = 2024, under5_mortality = 2024. 27 of 2100 requested values were missing in the World Bank data and were left out, not estimated."
+  ]
+}
