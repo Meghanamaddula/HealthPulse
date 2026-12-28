@@ -1,8 +1,11 @@
 # HealthPulse: Public Health Data Collection, Analysis and Visualization System
 
+> **A self-built personal learning project.** I made it to learn Python, APIs, JSON and data analysis
+> from scratch. It is not a client, commercial or production system.
+
 A Python pipeline that collects public health indicators from the **World Bank Open Data API**,
 processes the JSON responses, cleans and validates the data, analyses it, and produces
-publication-quality graphs, an Excel dashboard with native charts, and an automated analytical report.
+graphs, an Excel dashboard with native charts, and an automated analytical report.
 
 **Focus:** India compared with its South Asian neighbours, other large emerging economies,
 high-income countries and the World average, 2000–2024.
@@ -141,9 +144,10 @@ Python · requests · pandas · NumPy · Matplotlib · Seaborn · OpenPyXL · py
 
 ## About this project
 
-Built as a learning project and work sample by Meghana Maddula, final-year Data Science student.
-I developed it with step-by-step guidance from an AI assistant (Claude); I ran, tested and verified
-every step myself and can explain how each part works.
+HealthPulse is a self-built learning project by Meghana Maddula, a final-year Data Science student.
+I built it step by step to learn how a real data pipeline works, from calling an API to writing a report.
+I used an AI assistant (Claude) as a guide while learning. I ran, tested and checked every step myself
+and can explain how each part works.
 
 ## Licence
 
