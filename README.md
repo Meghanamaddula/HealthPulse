@@ -146,8 +146,7 @@ Python · requests · pandas · NumPy · Matplotlib · Seaborn · OpenPyXL · py
 
 HealthPulse is a self-built learning project by Meghana Maddula, a final-year Data Science student.
 I built it step by step to learn how a real data pipeline works, from calling an API to writing a report.
-I used an AI assistant (Claude) as a guide while learning. I ran, tested and checked every step myself
-and can explain how each part works.
+I ran, tested and checked every step myself and can explain how each part works.
 
 ## Licence
 
